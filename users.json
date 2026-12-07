@@ -1,0 +1,31 @@
+{
+  "yahyadouou": {
+    "password": "2bebf7a819efd696539d86dad5096050b2e282226b2be4ef2c83f79b664bf7c4",
+    "is_admin": true,
+    "credits": 20,
+    "guilds": [],
+    "created": 1796672218.0218177
+  },
+  "ippo": {
+    "password": "878293f25344ce7894f749aae26940206d364d7c077c1822fddfaba66dea2323",
+    "credits": 99995,
+    "created": 1796675478.4815524,
+    "guilds": [
+      {
+        "guild_id": "3107748278",
+        "clan_id": "3107748278",
+        "count": 4,
+        "region": "ME",
+        "at": 1796675559.601372
+      }
+    ],
+    "is_admin": false
+  },
+  "zabt": {
+    "password": "cdff0d26f2695bd92d03344246378453c91bc15eff8b2e6a7a2d6ce943cc6eac",
+    "is_admin": false,
+    "credits": 0,
+    "guilds": [],
+    "created": 1796675705.3782272
+  }
+}
